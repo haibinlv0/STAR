@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Training outputs
+runs/
+checkpoints/
+wandb/
+
+# Local secrets
+.env
+*.local.env
+
+# WorkBuddy project data
+.workbuddy/
